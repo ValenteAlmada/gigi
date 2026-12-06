@@ -1,1 +1,1 @@
-{"updated": "2026-12-05T20:37:16+00:00", "label": "05/12 20:37", "errors": ["umap: Command '['python3', '/home/runner/work/gigi/gigi/tools/../tools/umap_pull.py']' returned non-zero exit status 1."]}
+{"updated": "2026-12-06T02:25:17+00:00", "label": "06/12 02:25", "errors": ["umap: Command '['python3', '/home/runner/work/gigi/gigi/tools/../tools/umap_pull.py']' returned non-zero exit status 1.", "estações: <urlopen error timed out>", "sismos: <urlopen error timed out>"]}
